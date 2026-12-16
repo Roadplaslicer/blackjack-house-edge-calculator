@@ -1,0 +1,15 @@
+{
+  "name": "blackjack-house-edge-calculator",
+  "version": "1.0.0",
+  "description": "Blackjack house edge calculator: estimate the edge from table rules with additive rule effects.",
+  "type": "module",
+  "main": "src/estimate.js",
+  "exports": "./src/estimate.js",
+  "scripts": {
+    "test": "node --test",
+    "build-effects": "node tools/build-effects.mjs",
+    "check": "node tools/check-additive.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

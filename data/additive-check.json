@@ -1,0 +1,158 @@
+[
+  {
+    "rules": "1D S17 DAS",
+    "published": -0.1839,
+    "exact": -0.1839,
+    "estimate": -0.1839
+  },
+  {
+    "rules": "1D S17 no DAS",
+    "published": -0.0423,
+    "exact": -0.0425,
+    "estimate": -0.0424
+  },
+  {
+    "rules": "1D H17 DAS",
+    "published": 0.0072,
+    "exact": 0.0072,
+    "estimate": 0.0072
+  },
+  {
+    "rules": "1D H17 no DAS",
+    "published": 0.1513,
+    "exact": 0.1512,
+    "estimate": 0.1487
+  },
+  {
+    "rules": "2D S17 DAS",
+    "published": 0.1779,
+    "exact": 0.1778,
+    "estimate": 0.1778
+  },
+  {
+    "rules": "2D S17 no DAS",
+    "published": 0.3208,
+    "exact": 0.3206,
+    "estimate": 0.3206
+  },
+  {
+    "rules": "2D H17 DAS",
+    "published": 0.3797,
+    "exact": 0.3796,
+    "estimate": 0.3796
+  },
+  {
+    "rules": "2D H17 no DAS",
+    "published": 0.5252,
+    "exact": 0.5249,
+    "estimate": 0.5224
+  },
+  {
+    "rules": "4D S17 DAS",
+    "published": 0.3471,
+    "exact": 0.347,
+    "estimate": 0.347
+  },
+  {
+    "rules": "4D S17 no DAS",
+    "published": 0.4893,
+    "exact": 0.4891,
+    "estimate": 0.4891
+  },
+  {
+    "rules": "5D S17 DAS",
+    "published": 0.3804,
+    "exact": 0.3803,
+    "estimate": 0.3803
+  },
+  {
+    "rules": "5D S17 no DAS",
+    "published": 0.5225,
+    "exact": 0.5223,
+    "estimate": 0.5222
+  },
+  {
+    "rules": "6D S17 DAS",
+    "published": 0.4026,
+    "exact": 0.4026,
+    "estimate": 0.4026
+  },
+  {
+    "rules": "6D S17 no DAS",
+    "published": 0.5445,
+    "exact": 0.5444,
+    "estimate": 0.5444
+  },
+  {
+    "rules": "6D H17 DAS",
+    "published": 0.6151,
+    "exact": 0.6151,
+    "estimate": 0.6151
+  },
+  {
+    "rules": "6D H17 no DAS",
+    "published": 0.7598,
+    "exact": 0.7597,
+    "estimate": 0.7569
+  },
+  {
+    "rules": "8D S17 DAS",
+    "published": 0.4304,
+    "exact": 0.4303,
+    "estimate": 0.4303
+  },
+  {
+    "rules": "8D S17 no DAS",
+    "published": 0.5721,
+    "exact": 0.5719,
+    "estimate": 0.5719
+  },
+  {
+    "rules": "6D H17 DAS LS",
+    "published": null,
+    "exact": 0.5269,
+    "estimate": 0.5425
+  },
+  {
+    "rules": "6D S17 DAS RSA LS",
+    "published": null,
+    "exact": 0.2612,
+    "estimate": 0.2612
+  },
+  {
+    "rules": "6D S17 DAS 6:5",
+    "published": null,
+    "exact": 1.7623,
+    "estimate": 1.7623
+  },
+  {
+    "rules": "6D H17 DAS 6:5",
+    "published": null,
+    "exact": 1.9748,
+    "estimate": 1.9748
+  },
+  {
+    "rules": "1D H17 no DAS 6:5",
+    "published": null,
+    "exact": 1.5459,
+    "estimate": 1.5435
+  },
+  {
+    "rules": "1D H17 no DAS D10-11 6:5",
+    "published": null,
+    "exact": 1.8223,
+    "estimate": 1.8372
+  },
+  {
+    "rules": "2D H17 DAS RSA LS",
+    "published": null,
+    "exact": 0.2609,
+    "estimate": 0.2755
+  },
+  {
+    "rules": "8D H17 no DAS D9-11 split to 2",
+    "published": null,
+    "exact": 0.9195,
+    "estimate": 0.9352
+  }
+]

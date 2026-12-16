@@ -1,0 +1,270 @@
+{
+  "units": "percentage points of house edge; positive means worse for the player",
+  "decks": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8
+  ],
+  "base": {
+    "label": "dealer stands on soft 17, double on any two cards, double after split, split to 4 hands, split aces once with one card each, no surrender, blackjack pays 3:2, dealer peeks",
+    "rules": {
+      "h17": false,
+      "das": true,
+      "doubleOn": "any",
+      "splitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "surrender": "none",
+      "payout": 1.5,
+      "enhc": false
+    },
+    "engine": {
+      "1": -0.1839,
+      "2": 0.1778,
+      "4": 0.347,
+      "5": 0.3803,
+      "6": 0.4026,
+      "8": 0.4303
+    },
+    "appendix9": {
+      "1": -0.1839,
+      "2": 0.1779,
+      "4": 0.3471,
+      "5": 0.3804,
+      "6": 0.4026,
+      "8": 0.4304
+    }
+  },
+  "options": [
+    {
+      "id": "h17",
+      "field": "h17",
+      "value": true,
+      "label": "Dealer hits soft 17 (H17)",
+      "engine": {
+        "1": 0.1911,
+        "2": 0.2018,
+        "4": 0.2097,
+        "5": 0.2114,
+        "6": 0.2125,
+        "8": 0.214
+      },
+      "wooCalculator8": 0.214,
+      "wooRuleVariations": 0.22
+    },
+    {
+      "id": "no-das",
+      "field": "das",
+      "value": false,
+      "label": "No double after split",
+      "engine": {
+        "1": 0.1415,
+        "2": 0.1428,
+        "4": 0.1421,
+        "5": 0.1419,
+        "6": 0.1418,
+        "8": 0.1416
+      },
+      "wooCalculator8": 0.1415,
+      "wooRuleVariations": 0.14
+    },
+    {
+      "id": "double-9-11",
+      "field": "doubleOn",
+      "value": "9-11",
+      "label": "Double on 9, 10, 11 only",
+      "engine": {
+        "1": 0.1456,
+        "2": 0.1126,
+        "4": 0.1001,
+        "5": 0.0977,
+        "6": 0.0961,
+        "8": 0.0941
+      },
+      "wooCalculator8": 0.0941,
+      "wooRuleVariations": 0.09
+    },
+    {
+      "id": "double-10-11",
+      "field": "doubleOn",
+      "value": "10-11",
+      "label": "Double on 10, 11 only",
+      "engine": {
+        "1": 0.2937,
+        "2": 0.2283,
+        "4": 0.2006,
+        "5": 0.1955,
+        "6": 0.1921,
+        "8": 0.1878
+      },
+      "wooCalculator8": 0.1878,
+      "wooRuleVariations": 0.18
+    },
+    {
+      "id": "split-3",
+      "field": "splitHands",
+      "value": 3,
+      "label": "Split to 3 hands",
+      "engine": {
+        "1": 0.0015,
+        "2": 0.0049,
+        "4": 0.0069,
+        "5": 0.0073,
+        "6": 0.0076,
+        "8": 0.008
+      },
+      "wooCalculator8": 0.009,
+      "wooRuleVariations": 0.01
+    },
+    {
+      "id": "split-2",
+      "field": "splitHands",
+      "value": 2,
+      "label": "No resplitting (2 hands)",
+      "engine": {
+        "1": 0.0288,
+        "2": 0.0443,
+        "4": 0.0516,
+        "5": 0.0531,
+        "6": 0.054,
+        "8": 0.0552
+      },
+      "wooCalculator8": 0.0548,
+      "wooRuleVariations": 0.1
+    },
+    {
+      "id": "rsa",
+      "field": "resplitAces",
+      "value": true,
+      "label": "Resplit aces",
+      "engine": {
+        "1": -0.0312,
+        "2": -0.0529,
+        "4": -0.0647,
+        "5": -0.0671,
+        "6": -0.0688,
+        "8": -0.0708
+      },
+      "wooCalculator8": -0.0704,
+      "wooRuleVariations": -0.08
+    },
+    {
+      "id": "hsa",
+      "field": "hitSplitAces",
+      "value": true,
+      "label": "Draw to split aces",
+      "engine": {
+        "1": -0.1411,
+        "2": -0.1682,
+        "4": -0.1825,
+        "5": -0.1854,
+        "6": -0.1874,
+        "8": -0.1898
+      },
+      "wooCalculator8": -0.1899,
+      "wooRuleVariations": -0.19
+    },
+    {
+      "id": "late-surrender",
+      "field": "surrender",
+      "value": "late",
+      "label": "Late surrender",
+      "engine": {
+        "1": -0.022,
+        "2": -0.0512,
+        "4": -0.0668,
+        "5": -0.0703,
+        "6": -0.0726,
+        "8": -0.0758
+      },
+      "wooCalculator8": -0.0758,
+      "wooRuleVariations": -0.07,
+      "wooRuleVariationsNote": "published as +0.07% against a ten and +0.00% against an ace"
+    },
+    {
+      "id": "pays-6-5",
+      "field": "payout",
+      "value": 1.2,
+      "label": "Blackjack pays 6:5",
+      "engine": {
+        "1": 1.3948,
+        "2": 1.3735,
+        "4": 1.3631,
+        "5": 1.3611,
+        "6": 1.3597,
+        "8": 1.358
+      },
+      "wooCalculator8": 1.358,
+      "wooRuleVariations": 1.39
+    },
+    {
+      "id": "pays-7-5",
+      "field": "payout",
+      "value": 1.4,
+      "label": "Blackjack pays 7:5",
+      "engine": {
+        "1": 0.4649,
+        "2": 0.4578,
+        "4": 0.4544,
+        "5": 0.4537,
+        "6": 0.4532,
+        "8": 0.4527
+      },
+      "wooCalculator8": null,
+      "wooRuleVariations": 0.45
+    },
+    {
+      "id": "pays-1-1",
+      "field": "payout",
+      "value": 1,
+      "label": "Blackjack pays 1:1",
+      "engine": {
+        "1": 2.3246,
+        "2": 2.2892,
+        "4": 2.2719,
+        "5": 2.2684,
+        "6": 2.2661,
+        "8": 2.2633
+      },
+      "wooCalculator8": null,
+      "wooRuleVariations": 2.27
+    },
+    {
+      "id": "pays-2-1",
+      "field": "payout",
+      "value": 2,
+      "label": "Blackjack pays 2:1",
+      "engine": {
+        "1": -2.3246,
+        "2": -2.2892,
+        "4": -2.2719,
+        "5": -2.2684,
+        "6": -2.2661,
+        "8": -2.2633
+      },
+      "wooCalculator8": null,
+      "wooRuleVariations": -2.27
+    },
+    {
+      "id": "enhc",
+      "field": "enhc",
+      "value": true,
+      "label": "European no hole card (dealer blackjack takes doubles and splits)",
+      "engine": null,
+      "wooCalculator8": 0.1117,
+      "wooRuleVariations": 0.11,
+      "wooCalculator": {
+        "1": 0.1077,
+        "2": 0.1071,
+        "4": 0.1098,
+        "5": 0.1105,
+        "6": 0.1111,
+        "8": 0.1117
+      },
+      "note": "not modelled by the engine; the estimate uses the Wizard of Odds house edge calculator figure for the deck count"
+    }
+  ]
+}
